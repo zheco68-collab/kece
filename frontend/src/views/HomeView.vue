@@ -3,6 +3,7 @@ import { ref, reactive, computed, watch, onMounted, onBeforeUnmount } from 'vue'
 import { RouterLink, useRouter } from 'vue-router';
 import ClusterConsole from '@/components/ClusterConsole.vue';
 import HomePracticeBoard from '@/components/HomePracticeBoard.vue';
+import HomeSwarmIntro from '@/features/home-intro/HomeSwarmIntro.vue';
 import { systemApi } from '@/api/system';
 import DOMPurify from 'dompurify';
 import Prism from 'prismjs';
@@ -331,6 +332,8 @@ onMounted(async () => {
 
 <template>
   <div class="home">
+    <HomeSwarmIntro />
+
     <!-- 官网 Hero 区域（左侧硬核工程标语，右侧真实沙箱集群遥测控制台） -->
     <section class="hero container">
       <div class="hero-text">
